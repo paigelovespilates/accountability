@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="color-scheme" content="light">
+<title>you love teaching, but it’s starting to feel unsustainable | a 30-day program for pilates instructors</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  html { scroll-behavior: smooth; color-scheme: light; background: #EDEBE4; }
+  body { margin: 0; }
+  a { color: inherit; }
+  img { max-width: 100%; }
+  @media (max-width: 640px) {
+    h1 { font-size: 40px !important; }
+    h2 { font-size: 30px !important; }
+  }
+</style>
+</head>
+<body>
+<div style="font-family: 'DM Sans', sans-serif; color: #373930; background: #EDEBE4; line-height: 1.6; -webkit-font-smoothing: antialiased">
+
+<!-- HERO -->
+<section style="background: #373930; color: #F7F5EF; padding: 64px 24px 56px; text-align: center">
+<div style="max-width: 720px; margin: 0 auto">
+<div style="font-size: 13px; letter-spacing: 0.12em; color: #C9C4B2; margin-bottom: 20px; font-weight: 500">a 30-day program for pilates instructors</div>
+<h1 style="font-family: 'Cormorant Garamond', serif; font-weight: 600; font-size: 48px; line-height: 1.12; letter-spacing: -0.01em; margin: 0 0 20px">you love teaching,<br>but it’s starting to feel <em style="font-style: italic">unsustainable.</em></h1>
+<p style="font-size: 17px; color: #C9C4B2; max-width: 500px; margin: 0 auto 32px">you can feel burnout lurking, but it’s not the teaching that’s wearing you out. it’s all the class planning. 30 days to systematize the prep and remember why you love this.</p>
+<a href="#join" style="display: inline-block; background: #F7F5EF; color: #373930; font-weight: 600; font-size: 16px; text-decoration: none; padding: 16px 36px; border-radius: 3px; border: 1.5px solid #F7F5EF">join the program</a>
+<img src="hero.png" alt="Paige mid-class, sweaty and smiling, teaching a Pilates class" style="display: block; width: 100%; max-width: 420px; margin: 40px auto 0; border-radius: 4px; box-shadow: 0 24px 60px rgba(0,0,0,0.35)">
+<div style="font-size: 13px; color: #B5AF9C; margin-top: 14px; font-style: italic">january 11 → february 10 · enrollment closes january 6</div>
+</div>
+</section>
+
+<!-- RECOGNITION -->
+<section style="background: #EDEBE4; padding: 72px 24px">
+<div style="max-width: 720px; margin: 0 auto">
+<div style="font-size: 13px; letter-spacing: 0.1em; font-weight: 600; color: #5A5C50; margin-bottom: 14px">sound familiar?</div>
+<h2 style="font-family: 'Cormorant Garamond', serif; font-weight: 600; font-size: 38px; line-height: 1.1; letter-spacing: -0.01em; margin: 0 0 24px">you spend more time planning than you’d like, and you know it isn’t sustainable.</h2>
+<ul style="list-style: none; padding: 0; margin: 24px 0 0; display: flex; flex-direction: column; gap: 16px">
+<li style="display: flex; gap: 16px; align-items: flex-start; font-size: 16.3px"><span style="flex-shrink: 0; width: 8px; height: 8px; border-radius: 50%; background: #373930; margin-top: 10px"></span><span>you love teaching, but feel stretched thin by everything it takes</span></li>
+<li style="display: flex; gap: 16px; align-items: flex-start; font-size: 16.3px"><span style="flex-shrink: 0; width: 8px; height: 8px; border-radius: 50%; background: #373930; margin-top: 10px"></span><span>you keep meaning to find a better system, but nothing seems to stick</span></li>
+<li style="display: flex; gap: 16px; align-items: flex-start; font-size: 16.3px"><span style="flex-shrink: 0; width: 8px; height: 8px; border-radius: 50%; background: #373930; margin-top: 10px"></span><span>you want to grow without taking on another expensive training</span></li>
+<li style="display: flex; gap: 16px; align-items: flex-start; font-size: 16.3px"><span style="flex-shrink: 0; width: 8px; height: 8px; border-radius: 50%; background: #373930; margin-top: 10px"></span><span>you want honest feedback on how you cue and teach</span></li>
+</ul>
+<p style="font-size: 17.6px; max-width: 560px; margin: 28px 0 0">that amount of prep isn’t sustainable. week after week, it’s what drains you, and it’s how so many instructors end up burnt out. when I started teaching, I knew there had to be another way, so I built a system for everything.</p>
+</div>
+</section>
+
+<!-- WHAT THIS IS -->
+<section style="background: #E8E5DC; padding: 72px 24px">
+<div style="max-width: 720px; margin: 0 auto">
+<div style="font-size: 13px; letter-spacing: 0.1em; font-weight: 600; color: #5A5C50; margin-bottom: 14px">what this is</div>
+<h2 style="font-family: 'Cormorant Garamond', serif; font-weight: 600; font-size: 38px; line-height: 1.1; letter-spacing: -0.01em; margin: 0 0 24px">a more sustainable way to teach.</h2>
+<p style="font-size: 17.6px; max-width: 560px; margin: 0">if you’re feeling stretched thin, you’re in the right place. teaching should be something you can sustain, so you keep loving it and still have energy left to grow.</p>
+<ul style="list-style: none; padding: 0; margin: 24px 0 0; display: flex; flex-direction: column; gap: 16px">
+<li style="display: flex; gap: 16px; align-items: flex-start; font-size: 16.3px"><span style="flex-shrink: 0; width: 8px; height: 8px; border-radius: 50%; background: #373930; margin-top: 10px"></span><span><strong>4 short lessons per week</strong> (5–15 minutes each) on building a class plan formula, effective cueing, how to use my “exercise layering” framework, and finding your teaching voice, plus my exact weekly prep system</span></li>
+<li style="display: flex; gap: 16px; align-items: flex-start; font-size: 16.3px"><span style="flex-shrink: 0; width: 8px; height: 8px; border-radius: 50%; background: #373930; margin-top: 10px"></span><span><strong>a weekly prep system</strong>: how I plan a class, build a playlist, and learn a new routine without it taking over my week</span></li>
+<li style="display: flex; gap: 16px; align-items: flex-start; font-size: 16.3px"><span style="flex-shrink: 0; width: 8px; height: 8px; border-radius: 50%; background: #373930; margin-top: 10px"></span><span><strong>fresher ways to cue</strong> the exercises you already know and love, using my 4-step cue formula</span></li>
+<li style="display: flex; gap: 16px; align-items: flex-start; font-size: 16.3px"><span style="flex-shrink: 0; width: 8px; height: 8px; border-radius: 50%; background: #373930; margin-top: 10px"></span><span><strong>a weekly checkpoint with me</strong>: you teach a class you already teach, and I tell you where your cues land, where they don’t, and what to change first</span></li>
+<li style="display: flex; gap: 16px; align-items: flex-start; font-size: 16.3px"><span style="flex-shrink: 0; width: 8px; height: 8px; border-radius: 50%; background: #373930; margin-top: 10px"></span><span><strong>a toolkit that’s yours to keep</strong>: my class format template, the 4-step cue formula guide, and a cue bank you build as you go</span></li>
+<li style="display: flex; gap: 16px; align-items: flex-start; font-size: 16.3px"><span style="flex-shrink: 0; width: 8px; height: 8px; border-radius: 50%; background: #373930; margin-top: 10px"></span><span><strong>a group chat</strong> with other instructors, so you’re not figuring it out alone</span></li>
+</ul>
+</div>
+</section>
+
+<!-- THE SYSTEMS -->
+<section style="background: #EDEBE4; padding: 72px 24px">
+<div style="max-width: 720px; margin: 0 auto">
+<div style="font-size: 13px; letter-spacing: 0.1em; font-weight: 600; color: #5A5C50; margin-bottom: 14px">the systems</div>
+<h2 style="font-family: 'Cormorant Garamond', serif; font-weight: 600; font-size: 38px; line-height: 1.1; letter-spacing: -0.01em; margin: 0 0 24px">the exact systems I use to plan a class without it taking over my week.</h2>
+<p style="font-size: 17.6px; max-width: 560px; margin: 0">I used to spend 3 hours planning a class. now it takes 30 minutes. these are the systems that got me there.</p>
+<ul style="list-style: none; padding: 0; margin: 24px 0 0; display: flex; flex-direction: column; gap: 16px">
+<li style="display: flex; gap: 16px; align-items: flex-start; font-size: 16.3px"><span style="flex-shrink: 0; width: 8px; height: 8px; border-radius: 50%; background: #373930; margin-top: 10px"></span><span><strong>my weekly prep system</strong>: how I plan a class, build a playlist, and learn a new routine without it taking over my week</span></li>
+<li style="display: flex; gap: 16px; align-items: flex-start; font-size: 16.3px"><span style="flex-shrink: 0; width: 8px; height: 8px; border-radius: 50%; background: #373930; margin-top: 10px"></span><span><strong>the class plan framework</strong>: fill in a structure instead of starting from a blank page, so every class has flow</span></li>
+<li style="display: flex; gap: 16px; align-items: flex-start; font-size: 16.3px"><span style="flex-shrink: 0; width: 8px; height: 8px; border-radius: 50%; background: #373930; margin-top: 10px"></span><span><strong>the 4-step cue formula</strong>: cue any exercise clearly, and keep it fresh, without reinventing the wheel every time</span></li>
+<li style="display: flex; gap: 16px; align-items: flex-start; font-size: 16.3px"><span style="flex-shrink: 0; width: 8px; height: 8px; border-radius: 50%; background: #373930; margin-top: 10px"></span><span><strong>the exercise layering framework</strong>: one plan that works for everyone in the room</span></li>
+<li style="display: flex; gap: 16px; align-items: flex-start; font-size: 16.3px"><span style="flex-shrink: 0; width: 8px; height: 8px; border-radius: 50%; background: #373930; margin-top: 10px"></span><span><strong>your cue bank</strong>: your favorite cues for every exercise, in one place, so you’re never starting from scratch</span></li>
+</ul>
+<p style="font-size: 17.6px; max-width: 560px; margin: 28px 0 0"><strong>by day 30</strong>, you’ll have a complete system that cuts out hours of work, and a repeatable way to plan any class from start to finish.</p>
+</div>
+</section>
+
+<!-- HOW IT'S BUILT -->
+<section id="how" style="background: #373930; color: #F7F5EF; padding: 72px 24px">
+<div style="max-width: 720px; margin: 0 auto">
+<div style="font-size: 13px; letter-spacing: 0.1em; font-weight: 600; color: #C9C4B2; margin-bottom: 14px">how it’s built</div>
+<h2 style="font-family: 'Cormorant Garamond', serif; font-weight: 600; font-size: 38px; line-height: 1.1; letter-spacing: -0.01em; margin: 0 0 24px; color: #F7F5EF">four weeks to a more sustainable way of teaching.</h2>
+<p style="color: #C9C4B2; max-width: 560px; margin: 0">each week: learn one system, use it in a real class, and get my notes on what to adjust.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 28px 16px; margin-top: 40px; text-align: center">
+<div style="flex: 1 1 140px">
+<div style="font-family: 'Cormorant Garamond', serif; font-size: 35px; font-weight: 700; color: #F7F5EF; line-height: 1; margin-bottom: 6px">01</div>
+<div style="font-size: 14px; font-weight: 600; margin-bottom: 6px">plan in less time</div>
+<div style="font-size: 13px; color: #C9C4B2; line-height: 1.5">my class format template, pacing and transitions, and the weekly prep system</div>
+</div>
+<div style="flex: 1 1 140px">
+<div style="font-family: 'Cormorant Garamond', serif; font-size: 35px; font-weight: 700; color: #F7F5EF; line-height: 1; margin-bottom: 6px">02</div>
+<div style="font-size: 14px; font-weight: 600; margin-bottom: 6px">sharpen your cues</div>
+<div style="font-size: 13px; color: #C9C4B2; line-height: 1.5">the 4-step cue formula, and fresh ways to teach exercises you know</div>
+</div>
+<div style="flex: 1 1 140px">
+<div style="font-family: 'Cormorant Garamond', serif; font-size: 35px; font-weight: 700; color: #F7F5EF; line-height: 1; margin-bottom: 6px">03</div>
+<div style="font-size: 14px; font-weight: 600; margin-bottom: 6px">layer for every level</div>
+<div style="font-size: 13px; color: #C9C4B2; line-height: 1.5">one class that works for everyone in the room</div>
+</div>
+<div style="flex: 1 1 140px">
+<div style="font-family: 'Cormorant Garamond', serif; font-size: 35px; font-weight: 700; color: #F7F5EF; line-height: 1; margin-bottom: 6px">04</div>
+<div style="font-size: 14px; font-weight: 600; margin-bottom: 6px">teach it, with feedback</div>
+<div style="font-size: 13px; color: #C9C4B2; line-height: 1.5">a full class that puts it all together</div>
+</div>
+</div>
+</div>
+</section>
+
+<!-- FEEDBACK -->
+<section style="background: #EDEBE4; padding: 72px 24px">
+<div style="max-width: 720px; margin: 0 auto">
+<div style="font-size: 13px; letter-spacing: 0.1em; font-weight: 600; color: #5A5C50; margin-bottom: 14px">the checkpoints</div>
+<h2 style="font-family: 'Cormorant Garamond', serif; font-weight: 600; font-size: 38px; line-height: 1.1; letter-spacing: -0.01em; margin: 0 0 24px">someone finally watches you teach.</h2>
+<p style="font-size: 17.6px; max-width: 560px; margin: 0">most instructors never get this after certification. every week, I look at how clearly you cue, and how you come across: your pace, your confidence, the way a class feels to be in. then I tell you what to change first.</p>
+<p style="font-size: 17.6px; max-width: 560px; margin: 16px 0 0"><strong>want me right there with you?</strong> we meet over facetime or zoom each week. you teach, I coach you in the moment.</p>
+<p style="font-size: 17.6px; max-width: 560px; margin: 16px 0 0"><strong>want to fit it around your schedule?</strong> record when your week allows and send it in by your weekly deadline. I watch every video myself and send back feedback within 3 business days.</p>
+</div>
+</section>
+
+<!-- WHO IT'S FOR -->
+<section style="background: #E8E5DC; padding: 72px 24px">
+<div style="max-width: 720px; margin: 0 auto">
+<div style="font-size: 13px; letter-spacing: 0.1em; font-weight: 600; color: #5A5C50; margin-bottom: 14px">is this for you?</div>
+<h2 style="font-family: 'Cormorant Garamond', serif; font-weight: 600; font-size: 38px; line-height: 1.1; letter-spacing: -0.01em; margin: 0 0 24px">a good fit if you…</h2>
+<ul style="list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 16px">
+<li style="display: flex; gap: 16px; align-items: flex-start; font-size: 16.3px"><span style="flex-shrink: 0; width: 8px; height: 8px; border-radius: 50%; background: #373930; margin-top: 10px"></span><span>are certified and currently teaching (a few months to a few years in)</span></li>
+<li style="display: flex; gap: 16px; align-items: flex-start; font-size: 16.3px"><span style="flex-shrink: 0; width: 8px; height: 8px; border-radius: 50%; background: #373930; margin-top: 10px"></span><span>teach for 45 minutes, but spend way longer planning that class</span></li>
+<li style="display: flex; gap: 16px; align-items: flex-start; font-size: 16.3px"><span style="flex-shrink: 0; width: 8px; height: 8px; border-radius: 50%; background: #373930; margin-top: 10px"></span><span>would love to keep growing, but don’t have the time (or the budget) for another training</span></li>
+<li style="display: flex; gap: 16px; align-items: flex-start; font-size: 16.3px"><span style="flex-shrink: 0; width: 8px; height: 8px; border-radius: 50%; background: #373930; margin-top: 10px"></span><span>haven’t had anyone watch you teach since certification, so you can’t tell what’s working</span></li>
+<li style="display: flex; gap: 16px; align-items: flex-start; font-size: 16.3px"><span style="flex-shrink: 0; width: 8px; height: 8px; border-radius: 50%; background: #373930; margin-top: 10px"></span><span>plan every detail, then can’t feel the fun of it</span></li>
+<li style="display: flex; gap: 16px; align-items: flex-start; font-size: 16.3px"><span style="flex-shrink: 0; width: 8px; height: 8px; border-radius: 50%; background: #373930; margin-top: 10px"></span><span>catch yourself cueing the same exercises the same way, week after week</span></li>
+</ul>
+<h3 style="font-family: 'Cormorant Garamond', serif; font-weight: 600; font-size: 28px; margin: 40px 0 16px">not the right fit if you…</h3>
+<ul style="list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 16px">
+<li style="display: flex; gap: 16px; align-items: flex-start; font-size: 16.3px"><span style="flex-shrink: 0; width: 8px; height: 8px; border-radius: 50%; background: #373930; margin-top: 10px"></span><span>are looking for new exercises or advanced technique (that’s continuing education)</span></li>
+<li style="display: flex; gap: 16px; align-items: flex-start; font-size: 16.3px"><span style="flex-shrink: 0; width: 8px; height: 8px; border-radius: 50%; background: #373930; margin-top: 10px"></span><span>haven’t taught a class yet (my <a href="index.html" style="text-decoration: underline">first-class program</a> is built for you)</span></li>
+</ul>
+</div>
+</section>
+
+<!-- JOIN -->
+<section id="join" style="background: #EDEBE4; padding: 72px 24px">
+<div style="max-width: 720px; margin: 0 auto">
+<div style="font-size: 13px; letter-spacing: 0.1em; font-weight: 600; color: #5A5C50; margin-bottom: 14px">how to join</div>
+<h2 style="font-family: 'Cormorant Garamond', serif; font-weight: 600; font-size: 38px; line-height: 1.1; letter-spacing: -0.01em; margin: 0 0 24px">one program. two ways to join.</h2>
+<p style="font-size: 17.6px; max-width: 560px; margin: 0">growing as an instructor shouldn’t mean another expensive training. same lessons, same dates, same group chat either way. the difference is how you hand in each checkpoint.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 20px; margin-top: 32px">
+<div style="flex: 1 1 300px; background: #E8E5DC; border: 1.5px solid #373930; border-radius: 6px; padding: 32px 24px">
+<div style="font-size: 13px; letter-spacing: 0.1em; font-weight: 600; color: #5A5C50; margin-bottom: 8px">live</div>
+<div style="font-family: 'Cormorant Garamond', serif; font-size: 48px; font-weight: 700; line-height: 1">$310<span style="font-family: 'DM Sans', sans-serif; font-size: 17.6px; font-weight: 500; color: #5A5C50"> / program</span></div>
+<ul style="list-style: none; padding: 0; margin: 24px 0 28px">
+<li style="padding: 9px 0; border-bottom: 1px solid #D9D5C8; font-size: 15.7px">4 short lessons per week, including the weekly prep system</li>
+<li style="padding: 9px 0; border-bottom: 1px solid #D9D5C8; font-size: 15.7px">75 minutes of live 1:1 coaching with me over facetime or zoom</li>
+<li style="padding: 9px 0; border-bottom: 1px solid #D9D5C8; font-size: 15.7px">feedback on your cueing and presence every time you teach</li>
+<li style="padding: 9px 0; border-bottom: 1px solid #D9D5C8; font-size: 15.7px">a group chat with your fellow instructors</li>
+<li style="padding: 9px 0; font-size: 15.7px">your toolkit, yours to keep: class format template, 4-step cue formula guide, and a cue bank worksheet</li>
+</ul>
+<a target="_top" href="https://buy.stripe.com/8x214m79R8mo7s9cBa9oc02" style="display: inline-block; background: #373930; color: #F7F5EF; font-weight: 600; font-size: 16px; text-decoration: none; padding: 16px 32px; border-radius: 3px; border: 1.5px solid #373930">join live — $310</a>
+</div>
+<div style="flex: 1 1 300px; background: #E8E5DC; border: 1.5px solid #373930; border-radius: 6px; padding: 32px 24px">
+<div style="font-size: 13px; letter-spacing: 0.1em; font-weight: 600; color: #5A5C50; margin-bottom: 8px">video</div>
+<div style="font-family: 'Cormorant Garamond', serif; font-size: 48px; font-weight: 700; line-height: 1">$179<span style="font-family: 'DM Sans', sans-serif; font-size: 17.6px; font-weight: 500; color: #5A5C50"> / program</span></div>
+<ul style="list-style: none; padding: 0; margin: 24px 0 28px">
+<li style="padding: 9px 0; border-bottom: 1px solid #D9D5C8; font-size: 15.7px">4 short lessons per week, including the weekly prep system</li>
+<li style="padding: 9px 0; border-bottom: 1px solid #D9D5C8; font-size: 15.7px">four video reviews from me, with personalized feedback on your cueing and presence</li>
+<li style="padding: 9px 0; border-bottom: 1px solid #D9D5C8; font-size: 15.7px">a group chat with your fellow instructors</li>
+<li style="padding: 9px 0; font-size: 15.7px">your toolkit, yours to keep: class format template, 4-step cue formula guide, and a cue bank worksheet</li>
+</ul>
+<a target="_top" href="https://buy.stripe.com/3cI8wO1PxbyAfYFfNm9oc03" style="display: inline-block; background: #373930; color: #F7F5EF; font-weight: 600; font-size: 16px; text-decoration: none; padding: 16px 32px; border-radius: 3px; border: 1.5px solid #373930">join with video — $179</a>
+</div>
+</div>
+<div style="margin-top: 24px">
+<div style="font-size: 13.5px; color: #5A5C50; margin-top: 8px">january 11 → february 10 · enrollment closes january 6</div>
+</div>
+</div>
+</section>
+
+<!-- FAQ -->
+<section style="background: #E8E5DC; padding: 72px 24px">
+<div style="max-width: 720px; margin: 0 auto">
+<div style="font-size: 13px; letter-spacing: 0.1em; font-weight: 600; color: #5A5C50; margin-bottom: 14px">before you ask</div>
+<h2 style="font-family: 'Cormorant Garamond', serif; font-weight: 600; font-size: 38px; line-height: 1.1; letter-spacing: -0.01em; margin: 0 0 24px">a few things worth knowing</h2>
+<div style="border-top: 1px solid #C9C6BB; padding: 24px 0">
+<div style="font-weight: 600; font-size: 16.3px; margin-bottom: 8px">will this fix my burnout?</div>
+<div style="font-size: 15.7px; color: #4A4C41">I can’t promise that, and burnout can come from a lot of places. but over-preparing is a big one, and it’s fixable. that’s what this program goes after: less time planning, more clarity in how you teach, and a way of working you can actually keep up.</div>
+</div>
+<div style="border-top: 1px solid #C9C6BB; padding: 24px 0">
+<div style="font-weight: 600; font-size: 16.3px; margin-bottom: 8px">I’ve been teaching for a while. will this be too basic?</div>
+<div style="font-size: 15.7px; color: #4A4C41">the cue formula, class format, transitions, pacing and layering lessons apply to any class you teach, and the prep system is built for instructors with a full schedule. a few lessons (like booking your first class) are written for brand-new instructors, so feel free to skip those.</div>
+</div>
+<div style="border-top: 1px solid #C9C6BB; padding: 24px 0">
+<div style="font-weight: 600; font-size: 16.3px; margin-bottom: 8px">is this continuing education?</div>
+<div style="font-size: 15.7px; color: #4A4C41">no. you won’t learn new exercises. this is about the systems, cueing and class design around what you already teach.</div>
+</div>
+<div style="border-top: 1px solid #C9C6BB; padding: 24px 0">
+<div style="font-weight: 600; font-size: 16.3px; margin-bottom: 8px">what do I teach at the checkpoints?</div>
+<div style="font-size: 15.7px; color: #4A4C41">a class (or part of one) that you already teach. you don’t need to build anything new from scratch.</div>
+</div>
+<div style="border-top: 1px solid #C9C6BB; padding: 24px 0">
+<div style="font-weight: 600; font-size: 16.3px; margin-bottom: 8px">should I pick live or video?</div>
+<div style="font-size: 15.7px; color: #4A4C41">live if you want me coaching you in the moment, with a booked slot holding you to it. video if you’d rather record when your week allows and get my feedback afterward. same lessons, same dates, same group chat either way.</div>
+</div>
+<div style="border-top: 1px solid #C9C6BB; padding: 24px 0">
+<div style="font-weight: 600; font-size: 16.3px; margin-bottom: 8px">how much time does it take?</div>
+<div style="font-size: 15.7px; color: #4A4C41">lessons are 5–15 minutes, four per week. each week you hand in a checkpoint, either live (75 minutes of coaching across the four weeks) or by video.</div>
+</div>
+<div style="border-top: 1px solid #C9C6BB; padding: 24px 0">
+<div style="font-weight: 600; font-size: 16.3px; margin-bottom: 8px">does everyone start together?</div>
+<div style="font-size: 15.7px; color: #4A4C41">yes. everyone starts and finishes on the same dates, with checkpoints locked in on day 1. no rolling start.</div>
+</div>
+<div style="border-top: 1px solid #C9C6BB; padding: 24px 0">
+<div style="font-weight: 600; font-size: 16.3px; margin-bottom: 8px">what if I miss a slot or a deadline?</div>
+<div style="font-size: 15.7px; color: #4A4C41">you get one reschedule within the same week. if you miss the rescheduled slot or deadline, you lose it. your final class is the exception: you have up to two weeks after the program ends.</div>
+</div>
+<div style="border-top: 1px solid #C9C6BB; padding: 24px 0">
+<div style="font-weight: 600; font-size: 16.3px; margin-bottom: 8px">do I keep the materials after the program ends?</div>
+<div style="font-size: 15.7px; color: #4A4C41">yes. the class format template, the cue formula guide, and your cue bank are yours to keep and reuse for every class you teach after this one.</div>
+</div>
+<div style="border-top: 1px solid #C9C6BB; border-bottom: 1px solid #C9C6BB; padding: 24px 0">
+<div style="font-weight: 600; font-size: 16.3px; margin-bottom: 8px">what if I can’t make it after I’ve paid?</div>
+<div style="font-size: 15.7px; color: #4A4C41">life happens: if you can’t make this one, you can transfer your spot to the next one or gift it to a fellow instructor. no refunds once the program starts.</div>
+</div>
+</div>
+</section>
+
+<!-- FINAL CTA -->
+<section style="background: #373930; color: #F7F5EF; padding: 80px 24px; text-align: center">
+<div style="max-width: 720px; margin: 0 auto">
+<h2 style="font-family: 'Cormorant Garamond', serif; font-weight: 600; font-size: 38px; line-height: 1.1; letter-spacing: -0.01em; margin: 0 0 16px; color: #F7F5EF">day 30: the post-class highs, without the burnout.</h2>
+<p style="color: #C9C4B2; margin: 0 auto 32px; max-width: 460px">january 11 – february 10</p>
+<a href="#join" style="display: inline-block; background: #F7F5EF; color: #373930; font-weight: 600; font-size: 16px; text-decoration: none; padding: 16px 36px; border-radius: 3px; border: 1.5px solid #F7F5EF">join the program</a>
+</div>
+</section>
+
+<footer style="background: #373930; color: #B5AF9C; font-size: 13px; text-align: center; padding: 28px 24px 40px">
+paige loves pilates · questions? dm me on instagram <a href="https://www.instagram.com/paigelovespilates" style="color: #C9C4B2">@paigelovespilates</a>
+</footer>
+
+</div>
+<script>
+function sendH(){parent.postMessage({plpHeight:document.documentElement.scrollHeight},'*')}
+window.addEventListener('load',sendH);window.addEventListener('resize',sendH);
+if(window.ResizeObserver){new ResizeObserver(sendH).observe(document.body)}
+</script>
+</body>
+</html>
